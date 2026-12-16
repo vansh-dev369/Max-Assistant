@@ -1,0 +1,6 @@
+{
+  "name": "Max",
+  "description": "Futuristic voice-first Android AI assistant with reactive HUD waveform orb, bilingual EN/HI speech, background wake-word service, Gemini function calling, and local Room memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

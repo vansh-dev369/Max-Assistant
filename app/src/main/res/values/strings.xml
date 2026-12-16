@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Max</string>
+    <string name="hud_brand_title">MAX</string>
+    <string name="hud_subtitle_ready">NEURAL CORE ONLINE</string>
+    <string name="hud_state_idle">STANDBY</string>
+    <string name="hud_state_listening">LISTENING</string>
+    <string name="hud_state_thinking">PROCESSING</string>
+    <string name="hud_state_speaking">SPEAKING</string>
+    <string name="hud_state_error">LINK FAULT</string>
+    <string name="input_hint_en">Command Max or ask anything…</string>
+    <string name="input_hint_hi">मैक्स को कमांड दें या कुछ पूछें…</string>
+    <string name="send_button_cd">Send command</string>
+    <string name="mic_button_cd">Toggle voice listening</string>
+    <string name="settings_button_cd">Open settings</string>
+    <string name="back_button_cd">Navigate back</string>
+    <string name="wake_service_notification_title">Max</string>
+    <string name="wake_service_notification_text">Max is listening...</string>
+    <string name="wake_alert_notification_title">Max Activated</string>
+    <string name="wake_alert_notification_text">Listening for your command…</string>
+    <string name="settings_title">SYSTEM SETTINGS</string>
+    <string name="empty_state_title">MAX NEURAL INTERFACE</string>
+    <string name="empty_state_body">Tap the core orb, say "Max" with Sentry active, or type a command below.</string>
+    <string name="permission_mic_required">Microphone permission is required for voice commands and wake-word detection.</string>
+    <string name="permission_grant">Grant Access</string>
+    <string name="accessibility_service_label">Max Assistant Automation</string>
+    <string name="accessibility_service_description">Allows Max to read screen elements, perform navigation gestures, tap buttons by voice, and automate sending messages in Telegram, Signal, and WhatsApp.</string>
+    <string name="permissions_dashboard_title">PERMISSIONS &amp; ONBOARDING</string>
+    <string name="permissions_button_cd">Open permissions manager</string>
+</resources>

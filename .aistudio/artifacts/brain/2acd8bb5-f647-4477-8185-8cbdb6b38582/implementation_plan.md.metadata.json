@@ -1,0 +1,6 @@
+{
+  "summary": "Implementation plan for Max, a sci-fi HUD native Android AI assistant featuring an animated waveform orb, bilingual EN/HI voice pipeline, background 'Max' wake-word service, Firebase AI Logic + optional encrypted API key Gemini tool calling, safe device action intents, and Room persistent memory.",
+  "updatedAt": "2026-12-16T05:18:12.650702514Z",
+  "requestFeedback": true,
+  "userFacing": true
+}
